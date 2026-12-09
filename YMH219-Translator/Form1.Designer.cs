@@ -40,53 +40,52 @@
             // lblDurum
             // 
             lblDurum.AutoSize = true;
-            lblDurum.Location = new Point(481, 20);
+            lblDurum.Location = new Point(36, 434);
             lblDurum.Name = "lblDurum";
             lblDurum.Size = new Size(47, 20);
             lblDurum.TabIndex = 6;
             lblDurum.Text = "Hazır.";
-            lblDurum.Click += label1_Click;
             // 
             // txtSonuc
             // 
-            txtSonuc.Location = new Point(439, 54);
+            txtSonuc.Location = new Point(12, 244);
             txtSonuc.Multiline = true;
             txtSonuc.Name = "txtSonuc";
             txtSonuc.ReadOnly = true;
-            txtSonuc.Size = new Size(125, 34);
+            txtSonuc.Size = new Size(789, 166);
             txtSonuc.TabIndex = 7;
             // 
             // btnCevir
             // 
-            btnCevir.Location = new Point(458, 97);
+            btnCevir.Location = new Point(12, 209);
             btnCevir.Name = "btnCevir";
-            btnCevir.Size = new Size(94, 29);
+            btnCevir.Size = new Size(789, 29);
             btnCevir.TabIndex = 8;
             btnCevir.Text = "Çevir";
             btnCevir.UseVisualStyleBackColor = true;
             // 
             // txtGiris
             // 
-            txtGiris.Location = new Point(439, 132);
+            txtGiris.Location = new Point(12, 36);
             txtGiris.Multiline = true;
             txtGiris.Name = "txtGiris";
-            txtGiris.Size = new Size(125, 34);
+            txtGiris.Size = new Size(789, 156);
             txtGiris.TabIndex = 9;
             // 
             // cmbHedef
             // 
             cmbHedef.DropDownStyle = ComboBoxStyle.DropDownList;
             cmbHedef.FormattingEnabled = true;
-            cmbHedef.Location = new Point(429, 181);
+            cmbHedef.Location = new Point(492, 3);
             cmbHedef.Name = "cmbHedef";
-            cmbHedef.Size = new Size(151, 28);
+            cmbHedef.Size = new Size(309, 28);
             cmbHedef.TabIndex = 10;
             // 
             // btnDegistir
             // 
-            btnDegistir.Location = new Point(458, 215);
+            btnDegistir.Location = new Point(340, 2);
             btnDegistir.Name = "btnDegistir";
-            btnDegistir.Size = new Size(94, 29);
+            btnDegistir.Size = new Size(146, 29);
             btnDegistir.TabIndex = 11;
             btnDegistir.Text = "⇄";
             btnDegistir.UseVisualStyleBackColor = true;
@@ -95,9 +94,9 @@
             // 
             cmbKaynak.DropDownStyle = ComboBoxStyle.DropDownList;
             cmbKaynak.FormattingEnabled = true;
-            cmbKaynak.Location = new Point(429, 250);
+            cmbKaynak.Location = new Point(12, 2);
             cmbKaynak.Name = "cmbKaynak";
-            cmbKaynak.Size = new Size(151, 28);
+            cmbKaynak.Size = new Size(322, 28);
             cmbKaynak.TabIndex = 12;
             // 
             // Form1
