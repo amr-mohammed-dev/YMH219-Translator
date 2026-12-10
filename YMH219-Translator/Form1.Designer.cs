@@ -35,6 +35,8 @@
             cmbHedef = new ComboBox();
             btnDegistir = new Button();
             cmbKaynak = new ComboBox();
+            lstGecmis = new ListBox();
+            btnGecmisTemizle = new Button();
             SuspendLayout();
             // 
             // lblDurum
@@ -99,11 +101,31 @@
             cmbKaynak.Size = new Size(322, 28);
             cmbKaynak.TabIndex = 12;
             // 
+            // lstGecmis
+            // 
+            lstGecmis.FormattingEnabled = true;
+            lstGecmis.HorizontalScrollbar = true;
+            lstGecmis.Location = new Point(12, 475);
+            lstGecmis.Name = "lstGecmis";
+            lstGecmis.Size = new Size(640, 144);
+            lstGecmis.TabIndex = 13;
+            // 
+            // btnGecmisTemizle
+            // 
+            btnGecmisTemizle.Location = new Point(675, 500);
+            btnGecmisTemizle.Name = "btnGecmisTemizle";
+            btnGecmisTemizle.Size = new Size(105, 45);
+            btnGecmisTemizle.TabIndex = 14;
+            btnGecmisTemizle.Text = "Temizle";
+            btnGecmisTemizle.UseVisualStyleBackColor = true;
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(802, 513);
+            ClientSize = new Size(802, 713);
+            Controls.Add(btnGecmisTemizle);
+            Controls.Add(lstGecmis);
             Controls.Add(cmbKaynak);
             Controls.Add(btnDegistir);
             Controls.Add(cmbHedef);
@@ -127,5 +149,7 @@
         private ComboBox cmbHedef;
         private Button btnDegistir;
         private ComboBox cmbKaynak;
+        private ListBox lstGecmis;
+        private Button btnGecmisTemizle;
     }
 }
